@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            margin: 10px auto;
+            width: 40%;
+            text-align: center;
+            border-collapse: collapse;
+        }
+        caption{
+            margin-bottom: 10px;
+        }
+        td,th{
+            border: none;
+            padding: 2px;
+        }
+        td{
+            text-align: left;
+            vertical-align: top;
+        }
+        th{
+            text-align: center;
+        }
+        input[type="text"] {
+            width: 100%; /* Đảm bảo các input chiếm hết chiều rộng của ô */
+            padding: 8px;
+            box-sizing: border-box; /* Đảm bảo padding không làm thay đổi chiều rộng */
+        }
+        select {
+            width: 90%; /* Đảm bảo select chiếm hết chiều rộng của ô */
+            padding: 8px;
+            box-sizing: border-box;
+        }
+        textarea {
+            width: 100%; /* Đặt chiều rộng của textarea là 70% */
+            padding: 8px;
+            box-sizing: border-box;
+        }
+        .button-container {
+            text-align: center; /* Căn giữa các phần tử bên trong div */
+            margin: top 0;; /* Tùy chọn: tạo khoảng cách phía trên */
+        }
+        .gach{
+            border-top: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div style="background-color:cornflowerblue">
+        <form>
+        <table>
+            <caption><img src="../IMAGE/h11.png"></caption>
+            <th colspan="10"><h1>Registration Form</h1></th>
+            <tr>
+                <td colspan="10" style="text-align: center;">Register your Jackson Electronics product here</td>
+            </tr>
+            <tr>
+                <td colspan="2">First Name:</td>
+                <td></td>
+                <td ><input type="text"></td>
+                <td colspan="2">Last Name:</td>
+                <td colspan="3"><input type="text"></td>
+                <td colspan="2"></td>
+            </tr>
+            <tr>
+                <td colspan="2">Address#1:</td>
+                <td></td>
+                <td colspan="2" style="text-align: center;"><input type="text"></td>
+                <td></td>
+                <td></td>
+                <td colspan="2"></td>
+            </tr>
+            <tr>
+                <td colspan="2">Address#2:</td>
+                <td></td>
+                <td colspan="2" style="text-align: center;"><input type="text"></td>
+                <td></td>
+                <td></td>
+                <td colspan="2"></td>
+            </tr>
+            <tr>
+                <td colspan="2">City</td>
+                <td></td>
+                <td><input type="text"></td>
+                <td style="width:3%;">State</td>
+                <td><input type="text"></td>
+                <td>Zip</td>
+                <td colspan="2"><input type="text"></td>
+            </tr>
+            <tr>
+                <td colspan="2">Country</td>
+                <td></td>
+                <td><input type="text" name="Country"value="United Stated"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr class="gach">
+                <td colspan="3">Product</td>
+                <td>
+                    <select>
+                        <option value="ScanMaster">ScanMaster</option>
+                        <option value="ScanMaster2">ScanMaster2</option>
+                    </select>
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td colspan="2">Date Purchased</td>
+                <td></td>
+                <td colspan="2"><input type="text"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td colspan="2">Serial#</td>
+                <td></td>
+                <td colspan="2"><input type="text"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td rowspan="3" colspan="2">User for</td>
+                <td></td>
+                <td><input type="radio" name="user_for" value="Home"> Home</td>
+                <td colspan="4"><input type="radio" name="user_for" value="Educational Industrial"> Educational Industrial</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="radio" name="user_for" value="Business">Bussiness</td>
+                <td colspan="2"><input type="radio" name="user_for" value="Other">Other</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td colspan="2"><input type="radio" name="user_for" value="Govermment">Govermment</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td rowspan="2" colspan="2">System(check all that apply)</td>
+                <td></td>
+                <td><input type="checkbox" name="system[]" value="Windows"> Windows</td>
+                <td colspan="2"><input type="checkbox" name="system[]" value="Unix"> Unix</td>
+                <td></td>
+                <td></td>   
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="checkbox" name="system[]" value="Macintosh"> Macintosh</td>
+                <td colspan="2"><input type="checkbox" name="system[]" value="Other"> Other</td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr class="gach">
+                <td colspan="3">Comments?</td>
+                <td colspan="6" style="text-align: right">
+                    <textarea rows="10" cols="100" name="comments"></textarea>
+                </td>
+                </tr>
+            <tr>
+                <td colspan="10">
+                    <div class="button-container">
+                        <input type="submit" value="Click to register">
+                        <input type="reset" value="Click to cancel">
+                    </div>
+                </td>
+            </tr>
+        </table>
+        </form>
+    </div>
+</body>
+</html>
